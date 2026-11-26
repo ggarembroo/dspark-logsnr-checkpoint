@@ -1,0 +1,21 @@
+{
+  "architectures": [
+    "DFlashForCausalLM"
+  ],
+  "model_type": "dflash",
+  "torch_dtype": "float32",
+  "vocab_size": 8,
+  "context_length": 256,
+  "hidden_size": 32,
+  "num_hidden_layers": 2,
+  "intermediate_size": 64,
+  "num_attention_heads": 2,
+  "rms_norm_eps": 1e-05,
+  "target_layers": [
+    0,
+    1
+  ],
+  "log_snr_conditioning": true,
+  "min_log_snr": -9.0,
+  "max_log_snr": 9.0
+}
